@@ -1,15 +1,4 @@
-'''
-while True:
-    operation = input(...)
-    if operation == "exit":
-        break
-    try:
-        num1 = float(input(...))
-        num2 = float(input(...))
-    except ValueError:
-        print("Invalid number")
-        continue
-'''
+
 
 def main():
     calculator()
